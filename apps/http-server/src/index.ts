@@ -18,7 +18,8 @@ app.post("/signup", async (req,res) => {
     })
     res.json({
         message: "Signup successful",
-        id : user.id
+        id : user.id ,
+        
     })
 })
 
