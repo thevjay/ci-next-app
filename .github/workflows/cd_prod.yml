@@ -1,0 +1,15 @@
+name: Deploy to staging
+
+on:
+  push:
+    branches:
+      - production
+
+jobs:
+  redeploy_everything:
+    name: Deploying everything to the staging cluster
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Deploy via SSH
+        run: echo "HI "
